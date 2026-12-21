@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "movieBox": {
+    "enabled": true,
+    "mainUrl": "https://api3.aoneroom.com",
+    "authUrl": "https://apig.inmoviebox.com",
+    "h5Url": "https://moviebox01.com",
+    "h5RedirectUrl": "https://movie-box.co",
+    "appUserAgent": "com.community.mbox.in/50020042 (Linux; U; Android 16; en_IN; sdk_gphone64_x86_64; Build/BP22.250325.006; Cronet/133.0.6876.3)",
+    "webUserAgent": "Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36"
+  },
+  "netMirror": {
+    "enabled": true,
+    "baseUrl": "https://net52.cc"
+  },
+  "kissKh": {
+    "enabled": true,
+    "baseUrl": "https://kisskh.is/api",
+    "siteUrl": "https://kisskh.is"
+  },
+  "castleTv": {
+    "enabled": true,
+    "baseUrl": "https://api.hlowb.com"
+  },
+  "banglaPlex": {
+    "enabled": true,
+    "domains": [
+      "https://banglaplex.one",
+      "https://banglaplex.lat",
+      "https://banglaplex.biz"
+    ]
+  }
+}
