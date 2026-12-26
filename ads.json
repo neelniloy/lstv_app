@@ -1,4 +1,5 @@
 {
+  "preroll_enabled": false,
   "ads": [
     {
       "id": "house_advertise_with_us",
@@ -9,6 +10,28 @@
       "is_active": true,
       "expires_at": null
     }
+  ],
+  "overlay_settings": {
+    "enabled": true,
+    "first_after_minutes": 5,
+    "gap_minutes": 20,
+    "max_per_movie": 4,
+    "visible_seconds": 10,
+    "tv_visible_seconds": 20,
+    "show_on_pause": true,
+    "pause_gap_minutes": 5
+  },
+  "overlay_ads": [
+    {
+      "id": "house_advertise_card",
+      "title": "Advertise on LSTV",
+      "text": "Put your business in front of LSTV viewers. Message us on WhatsApp to start.",
+      "image_url": "https://raw.githubusercontent.com/neelniloy/lstv_app/master/assets/ad_lstv.png",
+      "target_url": "https://wa.me/8801774529736?text=I%20want%20to%20advertise%20on%20LSTV",
+      "cta_text": "বিজ্ঞাপন দিন",
+      "weight": 1,
+      "is_active": true,
+      "expires_at": null
+    }
   ]
 }
-
