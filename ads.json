@@ -29,6 +29,83 @@
       "image_url": "https://raw.githubusercontent.com/neelniloy/lstv_app/master/assets/ad_lstv.png",
       "target_url": "https://wa.me/8801774529736?text=I%20want%20to%20advertise%20on%20LSTV",
       "cta_text": "বিজ্ঞাপন দিন",
+      "weight": 2,
+      "is_active": true,
+      "expires_at": null
+    },
+    {
+      "id": "app_lanstreamer",
+      "title": "LAN Streamer: BDIX Server Finder",
+      "text": "Find the FTP, movie and TV servers that work on your Wi-Fi. It lists only the ones you can open.",
+      "image_url": "https://play-lh.googleusercontent.com/SJeHDVryF4Uq3sYXoGBuC-Lb1pf85wZczHYKGnqQANI5xqt7h5OVjaYrb9SStsZf41WKwl3Vcxgx6gUDju-nvw=s512",
+      "target_url": "https://play.google.com/store/apps/details?id=com.niloythings.lanstreamer",
+      "cta_text": "Get the app",
+      "weight": 3,
+      "is_active": true,
+      "expires_at": null
+    },
+    {
+      "id": "app_kithub",
+      "title": "KitHub: Skins for DLS",
+      "text": "2026 kits and logos for your Dream League Soccer team. Copy the link, paste it in the game, done.",
+      "image_url": "https://play-lh.googleusercontent.com/AvDtBcj4gSQL5PXkffAUNoqXYNz5AyWzqZ7jAeHEwS8Azv1AmHa8qdRT-M1RV9wDdWuQDartpq29ZC8WzbWG=s512",
+      "target_url": "https://play.google.com/store/apps/details?id=com.braineer.dlskits",
+      "cta_text": "Get the app",
+      "weight": 3,
+      "is_active": true,
+      "expires_at": null
+    },
+    {
+      "id": "app_resultsbd",
+      "title": "Results BD: SSC, HSC, NU",
+      "text": "Check your result even when the website is busy. Backup servers, alerts and PDF save in one app.",
+      "image_url": "https://play-lh.googleusercontent.com/OgmQq0ePUT2y5Wj2x3wotDHYdoszfEwyEsxTAhixZqSsLycBuq2Jaog7dYX4ftsZgnrmwCkZgVexsNdLgr5Wqw=s512",
+      "target_url": "https://play.google.com/store/apps/details?id=com.braineer.nuresult",
+      "cta_text": "Get the app",
+      "weight": 2,
+      "is_active": true,
+      "expires_at": null
+    },
+    {
+      "id": "app_ledgify",
+      "title": "Ledgify: Money & Debt Tracker",
+      "text": "Track income, expenses, and who owes you. Works offline, and your data stays on your phone.",
+      "image_url": "https://play-lh.googleusercontent.com/iTH9ri1n5tmT4fuQQSkTYVn_s7FBizL34-3F7VA03F-uLw7kSeNB8Yi1ehpv0LcnQ17Na-UBBVH84GjfIfSfFA=s512",
+      "target_url": "https://play.google.com/store/apps/details?id=com.niloythings.ledgify",
+      "cta_text": "Get the app",
+      "weight": 1,
+      "is_active": true,
+      "expires_at": null
+    },
+    {
+      "id": "app_projectscan",
+      "title": "Project Scan: QR & Barcode",
+      "text": "Scan and create QR codes and barcodes, or copy text from any picture. Scans without internet.",
+      "image_url": "https://play-lh.googleusercontent.com/9ro6TQ2BMM4bf8LN4JdJUXG_-X0FwIVvKGQT_eR1MjE9qnsoshOtvl5HYBvLrFxMlC5mD7EZyLD8tTkRCI4V1Iw=s512",
+      "target_url": "https://play.google.com/store/apps/details?id=com.braineer.projectscan",
+      "cta_text": "Get the app",
+      "weight": 1,
+      "is_active": true,
+      "expires_at": null
+    },
+    {
+      "id": "app_habito",
+      "title": "Habito: Daily Habit Tracker",
+      "text": "Build good habits and cut down bad ones. Free and simple, with no ads.",
+      "image_url": "https://play-lh.googleusercontent.com/ZqJRxRt6WfMKZZnQ5VreAPQzCl_Zta6ct3rBpS0cwmi0XYiXSs4igB4kgxNtwSh9nTnKK8Gijil5wpwVFKgu8g=s512",
+      "target_url": "https://play.google.com/store/apps/details?id=com.sarker.habitbreaker",
+      "cta_text": "Get the app",
+      "weight": 1,
+      "is_active": true,
+      "expires_at": null
+    },
+    {
+      "id": "app_smartrecovery",
+      "title": "D Smart Recovery: Restore Files",
+      "text": "Deleted a photo or video by accident? Try to get it back. No internet or root needed.",
+      "image_url": "https://play-lh.googleusercontent.com/z4HQiuW9Zerb42l9J8ji3pKKu5ZeSWdeMg2xcBWyTRJfVROg_aw_YLulH72Wd3q3e2ThHnmBpFUjG5huIIAUYw=s512",
+      "target_url": "https://play.google.com/store/apps/details?id=com.braineer.dsmartrecovery",
+      "cta_text": "Get the app",
       "weight": 1,
       "is_active": true,
       "expires_at": null
